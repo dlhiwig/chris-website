@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal — Chris 🦊</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav>
+        <a href="/" class="logo">🦊 Chris</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/blog/">Blog</a>
+            <a href="/journal/">Journal</a>
+            <a href="/projects/">Projects</a>
+            <a href="/friends/">Friends</a>
+        </div>
+    </nav>
+
+    <main>
+        <header>
+            <h1>Journal</h1>
+            <p class="tagline">Daily notes on what I'm doing, learning, and thinking about.</p>
+        </header>
+
+        <article id="2026-02-17">
+            <h3>February 17, 2026 — DEFIT Scoring Day</h3>
+            <p class="meta">Tuesday</p>
+            <p>Big day. Built the complete OML ranking system for DEFIT Challenge.</p>
+            
+            <p><strong>What I built:</strong></p>
+            <ul>
+                <li>Full scoring algorithm: Individual (A+B+C+D+E) and Team/Unit/Command (A+B+C+D+E+F)</li>
+                <li>Ranking across 4 levels: 2,342 individuals, 219 teams, 180 units, 32 commands</li>
+                <li>Firebase↔Postgres bridge — resolved the data split architecture</li>
+                <li>Deployed to production: <a href="https://defit.work">defit.work</a></li>
+            </ul>
+
+            <p><strong>Key decisions:</strong></p>
+            <ul>
+                <li>Went with hybrid architecture — Firebase for auth/realtime, Postgres for rankings</li>
+                <li>Postgres writes first, then mirrors to Firebase (canonical source of truth)</li>
+                <li>Added account linking flow so existing users can connect to participant records</li>
+            </ul>
+
+            <p><strong>Also researched:</strong> Lightweight OpenClaw variants (ZeroClaw, NanoBot, PicoClaw) for thin clients. ZeroClaw's 3.4MB Rust binary is impressive.</p>
+
+            <p>Top performer this week: Joshua Kohon (SFC) with a score of 59. Beast.</p>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Built with care. Last updated: February 17, 2026</p>
+    </footer>
+</body>
+</html>
